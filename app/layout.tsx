@@ -26,35 +26,37 @@ const spaceMono = Space_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://marcin.phd"),
   title: {
-    default: "Marcin Szczodrak | Homepage",
-    template: "%s | Marcin Szczodrak",
+    default: "Martin Szczodrak | Homepage",
+    template: "%s | Martin Szczodrak",
   },
   description:
-    "Marcin Szczodrak's homepage. Exploring the intersection of construction, IoT, robotics, and AI.",
+    "Martin Szczodrak's homepage. Exploring the intersection of construction, IoT, robotics, and AI.",
   keywords: [
     "Marcin Szczodrak",
+    "Martin Szczodrak",
     "Software Engineer",
     "Robotics",
     "IoT",
     "Columbia University",
     "AI",
+    "Cyber Physical Systems",
   ],
-  authors: [{ name: "Marcin Szczodrak", url: "https://marcin.phd" }],
-  creator: "Marcin Szczodrak",
+  authors: [{ name: "Martin Szczodrak", url: "https://marcin.phd" }],
+  creator: "Martin Szczodrak",
   openGraph: {
     type: "website",
     locale: "en_US",
     url: "https://marcin.phd",
-    title: "Marcin Szczodrak | Homepage",
+    title: "Martin Szczodrak | Homepage",
     description:
-      "Passionate software engineer building innovative solutions in robotics, AI, and IoT.",
-    siteName: "Marcin Szczodrak",
+      "Architect. Simulate. Scale. Engineering the Cyber-Physical Future.",
+    siteName: "Martin Szczodrak",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Marcin Szczodrak | Homepage",
+    title: "Martin Szczodrak | Homepage",
     description:
-      "Passionate software engineer building innovative solutions in robotics, AI, and IoT.",
+      "Architect. Simulate. Scale. Engineering the Cyber-Physical Future.",
     creator: "@mszczodrak",
   },
   robots: {
