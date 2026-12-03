@@ -1,53 +1,43 @@
-# Marcin Szczodrak | CEO & Founder | Deep Tech Systems Architect
+# Marcin Szczodrak, PhD — Founder & CEO, Refract Systems
 
-Updated April 15, 2026
+> Systems architect building deterministic digital twins for cyber-physical systems. What traditional EDA companies do at the transistor level, Refract Systems does at the microcontroller level—simulating multi-MCU networks, their communication buses, and physical plant interactions in vehicles, homes, robots, and drones.
 
-## Contact Information
+Updated December 2026
 
-* **Email**: contact@marcin.phd 
+## Contact & Links
+
+* **Website**: [marcin.phd](https://marcin.phd)
+* **Email**: contact@marcin.phd
 * **LinkedIn**: [linkedin.com/in/szczodrak](https://www.linkedin.com/in/szczodrak)
 * **GitHub**: [github.com/mszczodrak](https://github.com/mszczodrak)
-* **Company Website**: [refractsystems.com](https://refractsystems.com)
-* **Location**: Santa Clara, California, United States 
+* **Company**: [refractsystems.com](https://refractsystems.com) ([llms.txt](https://refractsystems.com/llms.txt))
+* **Flagship Product**: [virtmcu.com](https://virtmcu.com) ([llms.txt](https://virtmcu.com/llms.txt))
+* **Location**: Sunnyvale / Santa Clara, California, United States
 
-## Executive Philosophy
-> "Notice, Iterate, Simplify. With unconditional love for customers."
+## Current Focus: Refract Systems (2023 – Present)
 
-## Professional Summary
+Marcin Szczodrak is the Founder and CEO of **Refract Systems**, building deterministic, agent-native digital twins of cyber-physical systems.
 
-Marcin Szczodrak is the Founder and CEO of Refract Systems. Throughout his career leading high-stakes engineering initiatives at category-defining companies (Tesla, Google X, and as the first software hire at Figure), he repeatedly encountered a massive industry bottleneck: the fractured workflow between hardware and software in cyber-physical systems. 
+* **VirtMCU (Flagship — Cyber Layer, live at `api.virtmcu.com`)**: An instruction-accurate, multi-node MCU/SoC simulator delivered over the Model Context Protocol (MCP), REST API, and CLI. Engineering teams and AI coding agents flash unmodified firmware ELFs (ARM Cortex-M0/M3/M4/M7/M33/M55, Cortex-A15, RISC-V32) across cross-vendor silicon (ST, NXP, Nordic, Espressif, GD32) and deterministic buses (CAN/CAN-FD, Ethernet/GMAC/PTP, FlexRay, 802.15.4/OpenThread, Wi-Fi, UART, SPI) with bit-identical replay and time-travel debugging.
+* **Firmware Studio (Physics Layer)**: Couples VirtMCU microcontroller federations to continuous-time physical plant models (e.g., MuJoCo) for closed-loop robotics, drone, and automotive validation before hardware exists.
+* **Distributed Embedded Security & Verification**: Deterministic multi-node simulation organically surfaces timing-dependent bugs, race conditions, and distributed protocol vulnerabilities via coverage-guided fuzzing and bit-exact crash reproduction.
 
-He founded Refract Systems to solve this specific problem. He is a technical executive who specializes in shipping rapidly, building elite engineering cultures, and executing zero-to-one deep tech concepts into production-ready businesses. His current and absolute focus is establishing Refract Systems as the definitive digital twin and simulation layer for the cyber-physical world.
+*Honest engineering stance:* VirtMCU uses best-effort, reverse-engineered models that execute unmodified firmware with bit-identical simulation reproducibility; it does not claim 1:1 silicon parity and complements (rather than replaces) final physical hardware sign-off.
 
-## Founder Focus: Refract Systems (Jan 2023 - Present)
+## Track Record: Zero-to-One Cyber-Physical Systems
 
-**Refract Systems** is accelerating embedded systems development by enabling a deterministic, "Shift-Left" digital twin architecture. 
+* **Figure AI (Staff Software Engineer, Hire #1)**: Built the initial software infrastructure from `git init`, stood up humanoid compute and vision pipelines, and delivered the first RL locomotion demos.
+* **Tesla (Staff Software Engineer & Tech Lead)**: Designed and shipped distributed embedded systems (RTOS & Linux) across Megapack 2, Powerwall 2+/3, and Wireless Charging; Tech Lead for Tesla's Matter energy group.
+* **Google Brain & X, The Moonshot Factory (Senior SWE & Tech Lead)**: Tech Lead for FreeRTOS real-time control across 6-axis industrial robot arms, RL + Model Predictive Control, and MuJoCo/PyBullet hardware-in-the-loop CI/CD.
+* **Google Hardware / Nest (Senior SWE)**: Lead developer of Nest's production OpenThread stack; built a multi-protocol network simulator and the `Happy` verification tool (`github.com/openweave/happy`); led live field migrations for Nest Learning Thermostats.
+* **Essential (Systems Software Engineer)**: Led system architecture, security bootstrapping (mbed TLS X.509), and Thread/OpenThread design for AmbientOS.
 
-* **The Flagship Product:** Firmware Studio, a cloud-based platform that tightly couples cycle-accurate instruction-set emulators (VirtMCU) with external physical plant models.
-* **The Market Impact:** Empowering engineering teams in automotive, defense, space, and IoT to conduct rigorous Design Space Exploration (DSE), significantly optimizing compute power and Bill of Materials (BOM) prior to manufacturing.
+## Academic Foundation
 
-## Track Record: Zero-to-One Execution
+* **Ph.D. in Computer Science**, Columbia University (2015) — Distributed OS (`Fennec Fox`), runtime reconfiguration language (`Swift Fox`), hardware-software-network co-design, and testbeds for low-power cyber-physical systems.
+* **Selected Venues**: ACM SenSys, ACM MobiSys, IEEE INFOCOM, IEEE SIES, IEEE DCOSS.
 
-Marcin's career prior to Refract was defined by rapid, high-impact "tours of duty" at elite organizations, gathering the technical primitives required to build Refract.
+## Who Should Reach Out
 
-* **Figure (Staff Software Engineer, Hire #1)**: Scaled the founding software infrastructure from `git init` to functional humanoid management systems in months. Developed the first reinforcement-learning locomotion demos. Left to solve the simulation bottleneck he identified while building these systems.
-* **Tesla (Staff Software Engineer & Tech Lead)**: Led the Matter Standard Energy Group. Designed and shipped distributed embedded systems for grid-scale energy (Megapack 2) and residential storage (Powerwall 2+/3). 
-* **Google Brain & X, The Moonshot Factory (Senior SWE & Tech Lead)**: Architected real-time control systems (FreeRTOS) for fleets of 6-axis arm robots and low-latency PubSub systems for real-time teleoperation.
-* **Google Hardware / Nest (Senior SWE)**: Led production adaptation of OpenThread (now a global smart home standard) and shipped foundational code for the 3rd Gen Nest Learning Thermostat.
-
-## Foundational Research & Academia
-
-Before transitioning to industry, Marcin built a deep theoretical foundation in IoT and Cyber-Physical Systems.
-
-* **Ph.D. in Computer Science**, Columbia University.
-* **Publications:** Authored over 15 peer-reviewed papers on energy-harvesting networked tags, heterogeneous wireless testbeds, and deterministic sensor networks (featured in ACM SenSys, IEEE INFOCOM, IEEE SIES).
-
-## Open Source & Community Initiatives
-
-While 100% focused on Refract Systems, Marcin occasionally contributes to high-leverage side initiatives that sharpen his engineering and leadership toolkit:
-* **Sauver**: Creator of an open-source, agentic defense layer for the inbox using Model Context Protocol (MCP).
-* **Landmark Lessons**: Host of a podcast deconstructing the pivotal moments of world-class entrepreneurs.
-
-## Languages
-* **English** (Native/Fluent)
-* **Polish** (Native/Fluent)
+* **Engineering Teams & Enterprise Buyers** (Automotive/SDV, Robotics, Drones, Defense, IoT, Semiconductors): Evaluating virtualized HIL, pre-silicon Design Space Exploration (DSE), AI-driven firmware CI/CD, or distributed embedded security testing → start at [virtmcu.com](https://virtmcu.com) or email `contact@marcin.phd`.
+* **Engineers & Researchers**: Building deterministic simulation, QEMU/emulation, PDES, embedded security/fuzzing, or agent-native developer tools → reach out directly with what you are building.

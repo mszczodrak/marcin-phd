@@ -14,7 +14,7 @@ const products: Product[] = [
   {
     title: "VirtMCU",
     description:
-      "A high-performance simulation engine enabling deterministic execution of embedded platforms with native speed.",
+      "Instruction-accurate, multi-node microcontroller simulation delivered over MCP, REST, and CLI. Run unmodified ARM & RISC-V firmware across cross-vendor silicon and deterministic buses (CAN-FD, Ethernet/PTP, FlexRay, 802.15.4/Thread, Wi-Fi, UART, SPI) with bit-identical replay, time-travel debugging, and coverage-guided fuzzing—no physical hardware required.",
     link: "https://virtmcu.com",
     logo: "/images/virtmcu_logo.svg",
     visual: (
@@ -49,7 +49,7 @@ const RefractSystems = () => {
               </h2>
             </div>
             <p className="text-zinc-500 max-w-2xl text-lg font-light">
-              Building the future of cyber-physical systems development through high-fidelity digital twins and deterministic simulation.
+              Deterministic, agent-native digital twins for cyber-physical systems—from multi-MCU networks and wired/wireless buses to continuous-time physics co-simulation.
             </p>
           </div>
           <a
@@ -107,6 +107,25 @@ const RefractSystems = () => {
               </Card>
             </a>
           ))}
+        </div>
+
+        <div className="mt-12 grid md:grid-cols-2 gap-8 border-t border-zinc-200 pt-10">
+          <div className="space-y-2">
+            <h3 className="text-lg font-medium text-zinc-900 tracking-tight">
+              Firmware Studio — Physics Co-Simulation
+            </h3>
+            <p className="text-zinc-600 text-sm sm:text-base leading-relaxed font-light">
+              Couples VirtMCU microcontroller federations to continuous-time physical plant models (e.g., MuJoCo) so robotics, drone, and automotive teams can validate unmodified firmware against physics before hardware exists.
+            </p>
+          </div>
+          <div className="space-y-2">
+            <h3 className="text-lg font-medium text-zinc-900 tracking-tight">
+              Distributed Embedded Security &amp; Verification
+            </h3>
+            <p className="text-zinc-600 text-sm sm:text-base leading-relaxed font-light">
+              Simulating multi-node embedded systems deterministically organically surfaces timing-dependent race conditions, protocol edge cases, and firmware vulnerabilities—turning intermittent bugs into bit-exact, time-travel-debuggable traces.
+            </p>
+          </div>
         </div>
       </div>
     </section>

@@ -41,13 +41,42 @@ export function Footer() {
           ))}
         </div>
       </div>
-      <div className="container mx-auto px-6 md:px-12 lg:px-24 mt-8 flex flex-col md:flex-row justify-between items-center text-sm text-zinc-500 font-light">
+      <div className="container mx-auto px-6 md:px-12 lg:px-24 mt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-zinc-500 font-light">
         <p>
           &copy; {new Date().getFullYear()} Marcin Szczodrak. All rights
           reserved.
         </p>
+        <div className="flex flex-wrap items-center gap-5">
+          <a
+            href="https://refractsystems.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-zinc-900 transition-colors"
+          >
+            Refract Systems
+          </a>
+          <a
+            href="https://virtmcu.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-zinc-900 transition-colors"
+          >
+            VirtMCU
+          </a>
+          <a
+            href="mailto:contact@marcin.phd"
+            className="hover:text-zinc-900 transition-colors"
+          >
+            contact@marcin.phd
+          </a>
+          <a
+            href="/llms.txt"
+            className="hover:text-zinc-900 transition-colors font-mono text-xs"
+          >
+            llms.txt
+          </a>
+        </div>
       </div>
-      <a href="/llms.txt" className="hidden" aria-label="llms" />
     </footer>
   );
 }

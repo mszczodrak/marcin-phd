@@ -26,37 +26,49 @@ const spaceMono = Space_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://marcin.phd"),
   title: {
-    default: "Martin Szczodrak | Homepage",
-    template: "%s | Martin Szczodrak",
+    default: "Marcin Szczodrak, PhD | Deterministic Cyber-Physical Systems",
+    template: "%s | Marcin Szczodrak, PhD",
   },
   description:
-    "Martin Szczodrak's homepage. Exploring the intersection of construction, IoT, robotics, and AI.",
+    "Founder & CEO of Refract Systems (VirtMCU). Building deterministic digital twins for cyber-physical systems—simulating multi-MCU networks, buses, and physical plant interactions.",
   keywords: [
     "Marcin Szczodrak",
     "Martin Szczodrak",
-    "Software Engineer",
+    "Refract Systems",
+    "VirtMCU",
+    "Deterministic Cyber-Physical Systems",
+    "Cyber-Physical Systems",
+    "Digital Twins",
+    "Deterministic Simulation",
+    "Microcontroller Emulation",
+    "Distributed Embedded Systems",
+    "Embedded Security",
+    "Model Context Protocol",
     "Robotics",
-    "IoT",
     "Columbia University",
-    "AI",
-    "Cyber Physical Systems",
   ],
-  authors: [{ name: "Martin Szczodrak", url: "https://marcin.phd" }],
-  creator: "Martin Szczodrak",
+  authors: [{ name: "Marcin Szczodrak", url: "https://marcin.phd" }],
+  creator: "Marcin Szczodrak",
+  alternates: {
+    canonical: "/",
+    types: {
+      "text/markdown": "https://marcin.phd/llms.txt",
+    },
+  },
   openGraph: {
     type: "website",
     locale: "en_US",
     url: "https://marcin.phd",
-    title: "Martin Szczodrak | Homepage",
+    title: "Marcin Szczodrak, PhD | Deterministic Cyber-Physical Systems",
     description:
-      "Architect. Simulate. Scale. Engineering the Cyber-Physical Future.",
-    siteName: "Martin Szczodrak",
+      "What EDA does at the transistor level, Refract Systems does at the microcontroller level—deterministic digital twins for vehicles, homes, robots, and drones.",
+    siteName: "Marcin Szczodrak, PhD",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Martin Szczodrak | Homepage",
+    title: "Marcin Szczodrak, PhD | Deterministic Cyber-Physical Systems",
     description:
-      "Architect. Simulate. Scale. Engineering the Cyber-Physical Future.",
+      "What EDA does at the transistor level, Refract Systems does at the microcontroller level—deterministic digital twins for vehicles, homes, robots, and drones.",
     creator: "@mszczodrak",
   },
   robots: {
@@ -70,6 +82,70 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
+};
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://marcin.phd/#person",
+      name: "Marcin Szczodrak",
+      alternateName: "Martin Szczodrak",
+      honorificSuffix: "PhD",
+      url: "https://marcin.phd",
+      email: "mailto:contact@marcin.phd",
+      jobTitle: "Founder & CEO",
+      worksFor: {
+        "@id": "https://refractsystems.com/#organization",
+      },
+      alumniOf: {
+        "@type": "CollegeOrUniversity",
+        name: "Columbia University",
+      },
+      knowsAbout: [
+        "Deterministic Cyber-Physical Systems",
+        "Digital Twins",
+        "Microcontroller Simulation",
+        "Distributed Embedded Systems",
+        "Embedded Security",
+        "Hardware-in-the-Loop Virtualization",
+        "Model Context Protocol",
+        "Robotics",
+      ],
+      sameAs: [
+        "https://www.linkedin.com/in/szczodrak",
+        "https://github.com/mszczodrak",
+        "https://x.com/mszczodrak",
+        "https://refractsystems.com",
+        "https://virtmcu.com",
+      ],
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://refractsystems.com/#organization",
+      name: "Refract Systems",
+      url: "https://refractsystems.com",
+      founder: {
+        "@id": "https://marcin.phd/#person",
+      },
+      description:
+        "Deterministic, agent-native digital twins of cyber-physical systems, starting with the CPUs and buses inside embedded systems.",
+      sameAs: ["https://virtmcu.com"],
+    },
+    {
+      "@type": "SoftwareApplication",
+      name: "VirtMCU",
+      url: "https://virtmcu.com",
+      applicationCategory: "DeveloperApplication",
+      operatingSystem: "Cloud",
+      creator: {
+        "@id": "https://refractsystems.com/#organization",
+      },
+      description:
+        "Instruction-accurate, multi-node microcontroller simulator with deterministic virtual time, time-travel debugging, and MCP-native agent control.",
+    },
+  ],
 };
 
 export default function RootLayout({
@@ -87,6 +163,10 @@ export default function RootLayout({
         <Navbar />
         {children}
         <Footer />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
       </body>
     </html>
   );
